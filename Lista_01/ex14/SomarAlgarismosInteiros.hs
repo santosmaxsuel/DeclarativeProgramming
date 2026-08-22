@@ -1,0 +1,1 @@
+somarAlgarismosInteiros :: Int -> Int
