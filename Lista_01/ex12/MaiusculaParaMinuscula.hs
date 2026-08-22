@@ -3,6 +3,7 @@ maiusculaParaMinuscula letra = if letra >= 'A' && letra <= 'Z' then toEnum (from
                                else letra
 
 
+-- Tabela ASCII
 -- 'A' → 65
 -- 'B' → 66
 -- 'C' → 67
