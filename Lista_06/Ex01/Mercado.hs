@@ -19,4 +19,7 @@ buscarBdAux :: CodigoBarra -> BancoDeDados -> (Nome, Preco)
 buscarBdAux bd [] = ("", 0)
 buscarBdAux cod ((codigo, nome, preco) : resto)
   | cod == codigo = (nome, preco)
-  | otherwise =  buscarBdAux cod resto  
+  | otherwise =  buscarBdAux cod resto
+
+buscarBd :: CodigoBarra -> (Nome, Preco)
+buscarBd codigo = buscarBdAux codigo bd 
