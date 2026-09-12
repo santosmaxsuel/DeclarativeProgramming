@@ -36,3 +36,9 @@ dividir :: Int -> String
 dividir valor
   | valor == 0 = show 0
   | otherwise  = show (valor `div` 100) ++ "."  ++ show (valor `mod` 100) 
+
+
+-- Questão 5
+repetir :: Int -> String -> String
+repetir 0 _ = "" -- Only the 1st element matters to recursion
+repetir x y = y ++ repetir(x - 1) y
