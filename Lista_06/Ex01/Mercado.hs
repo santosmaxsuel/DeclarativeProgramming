@@ -15,11 +15,18 @@ bd = [
     (1006, "Feijao", 780)
   ]
 
+-- Questão 1
 buscarBdAux :: CodigoBarra -> BancoDeDados -> (Nome, Preco)
 buscarBdAux bd [] = ("", 0)
 buscarBdAux cod ((codigo, nome, preco) : resto)
   | cod == codigo = (nome, preco)
   | otherwise = buscarBdAux cod resto
 
+-- Questão 2
 buscarBd :: CodigoBarra -> (Nome, Preco)
 buscarBd codigo = buscarBdAux codigo bd 
+
+-- Questão 3
+fazerConta :: [CodigoBarra] -> [(Nome, Preco)]
+fazerConta [] = []
+fazerConta (codigo : resto) = buscarBd codigo : fazerConta resto
