@@ -30,3 +30,9 @@ buscarBd codigo = buscarBdAux codigo bd
 fazerConta :: [CodigoBarra] -> [(Nome, Preco)]
 fazerConta [] = []
 fazerConta (codigo : resto) = buscarBd codigo : fazerConta resto
+
+-- Questão 4
+dividir :: Int -> String
+dividir valor
+  | valor == 0 = show 0
+  | otherwise  = show (valor `div` 100) ++ "."  ++ show (valor `mod` 100) 
