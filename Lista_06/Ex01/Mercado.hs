@@ -53,3 +53,8 @@ formatarLinha (nome, preco) =
   where
   precoFormatado = dividir preco
   qtdPontos = tamanhoLinha - length nome - length precoFormatado
+
+-- Questao 7
+formatarLinhas :: [(Nome, Preco)] -> String
+formatarLinhas [] = ""
+formatarLinhas ((nome, preco) : resto) = formatarLinha (nome, preco) ++ formatarLinhas resto
