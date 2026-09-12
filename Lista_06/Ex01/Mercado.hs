@@ -42,3 +42,14 @@ dividir valor
 repetir :: Int -> String -> String
 repetir 0 _ = "" -- Only the 1st element matters to recursion
 repetir x y = y ++ repetir(x - 1) y
+
+-- Questão 6
+tamanhoLinha :: Int
+tamanhoLinha = 30
+
+formatarLinha :: (Nome, Preco) -> String
+formatarLinha (nome, preco) =
+  nome ++ repetir qtdPontos "." ++ precoFormatado ++ "\n"
+  where
+  precoFormatado = dividir preco
+  qtdPontos = tamanhoLinha - length nome - length precoFormatado
