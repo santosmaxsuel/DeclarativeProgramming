@@ -13,3 +13,11 @@ vazia _ = False
 meuLength :: [a] -> Int
 meuLength [] = 0
 meuLength (_ : resto) = 1 + meuLength resto
+
+-- ------------------------------------------------
+-- Questao 3
+-- ------------------------------------------------
+
+meuSum :: Num a => [a] -> a
+meuSum [] = 0
+meuSum (x : y) = x + meuSum y
