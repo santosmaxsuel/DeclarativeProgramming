@@ -10,3 +10,6 @@ vazia _ = False
 -- Questao 2
 -- ------------------------------------------------
 
+meuLength :: [a] -> Int
+meuLength [] = 0
+meuLength (_ : resto) = 1 + meuLength resto
