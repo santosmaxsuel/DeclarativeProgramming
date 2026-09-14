@@ -56,3 +56,12 @@ somarListas :: [Int] -> [Int] -> [Int]
 somarListas [] _ = []
 somarListas _ [] = []
 somarListas (x : xs) (y : ys) = (x + y) : somarListas xs ys
+
+-- ------------------------------------------------
+-- Questao 7
+-- ------------------------------------------------
+
+intercalar :: [Int] -> [Int] -> [Int]
+intercalar [] ys = ys
+intercalar xs [] = xs
+intercalar (x : xs) (y : ys) = x : y : intercalar xs ys
