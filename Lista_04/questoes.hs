@@ -21,3 +21,21 @@ meuLength (_ : resto) = 1 + meuLength resto
 meuSum :: Num a => [a] -> a
 meuSum [] = 0
 meuSum (x : y) = x + meuSum y
+
+-- ------------------------------------------------
+-- Questao 4 A
+-- ------------------------------------------------
+
+maior :: [Int] -> Int
+maior [x] = x
+maior (x : xs) = max x (maior xs)
+
+-- ------------------------------------------------
+-- Questao 4 B
+-- ------------------------------------------------
+
+maior2 :: [Int] -> Int
+maior2 [x] = x
+maior2 (x : xs)
+  | x > maior xs = x
+  | otherwise    = maior xs
