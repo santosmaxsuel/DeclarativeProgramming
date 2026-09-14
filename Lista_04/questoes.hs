@@ -65,3 +65,10 @@ intercalar :: [Int] -> [Int] -> [Int]
 intercalar [] ys = ys
 intercalar xs [] = xs
 intercalar (x : xs) (y : ys) = x : y : intercalar xs ys
+
+-- ------------------------------------------------
+-- Questao 8
+-- ------------------------------------------------
+
+quadradoImpares :: Int -> [Int]
+quadradoImpares n = [x ^ 2 | x <- [1 .. n], odd x]
