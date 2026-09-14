@@ -89,3 +89,7 @@ quantidadeVendidaEstado estado ((e, c, quant) : resto)
   | estado == e = quant + quantidadeVendidaEstado estado resto
   | otherwise   = quantidadeVendidaEstado estado resto
 
+quantidadeTotalVendida :: [(String, String, Int)] -> Int
+quantidadeTotalVendida [] = 0
+quantidadeTotalVendida ((estado, cidade, quantidade) : resto) = quantidade + quantidadeTotalVendida resto
+
