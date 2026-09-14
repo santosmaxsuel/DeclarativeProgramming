@@ -39,3 +39,11 @@ maior2 [x] = x
 maior2 (x : xs)
   | x > maior xs = x
   | otherwise    = maior xs
+
+-- ------------------------------------------------
+-- Questao 5
+-- ------------------------------------------------
+
+dobrar :: [Int] -> [Int]
+dobrar [] = []
+dobrar (x : xs) = (x * 2) : dobrar xs
