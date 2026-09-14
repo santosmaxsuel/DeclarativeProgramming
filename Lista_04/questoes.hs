@@ -47,3 +47,12 @@ maior2 (x : xs)
 dobrar :: [Int] -> [Int]
 dobrar [] = []
 dobrar (x : xs) = (x * 2) : dobrar xs
+
+-- ------------------------------------------------
+-- Questao 6
+-- ------------------------------------------------
+
+somarListas :: [Int] -> [Int] -> [Int]
+somarListas [] _ = []
+somarListas _ [] = []
+somarListas (x : xs) (y : ys) = (x + y) : somarListas xs ys
