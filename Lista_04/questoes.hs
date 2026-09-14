@@ -72,3 +72,20 @@ intercalar (x : xs) (y : ys) = x : y : intercalar xs ys
 
 quadradoImpares :: Int -> [Int]
 quadradoImpares n = [x ^ 2 | x <- [1 .. n], odd x]
+
+-- ------------------------------------------------
+-- ------------------------------------------------
+-- ------------------------------------------------
+
+vendas :: [(String, String, Int)]
+vendas = [("SP", "São Paulo", 100),
+          ("RJ", "Rio de Janeiro", 50),
+          ("SP", "Campinas", 30),
+          ("RJ", "Petrópolis", 70)]
+
+quantidadeVendidaEstado :: String -> [(String, String, Int)] -> Int
+quantidadeVendidaEstado _ [] = 0
+quantidadeVendidaEstado estado ((e, cid, quant) : resto)
+  | estado == e = quant + quantidadeVendidaEstado estado resto
+  | otherwise   = quantidadeVendidaEstado estado resto
+
