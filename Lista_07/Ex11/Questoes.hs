@@ -45,8 +45,9 @@ aumentarNotas xs = map (\(_, _, nota) -> min 10.0 (nota + 0.5)) xs
 -------
 -- E --
 -------
--- 
-
+-- filter (\(_, _, nota) -> nota >= 7) xs
+notaMaiorIgualSete :: [(String, Int, Float)] -> [(String, Int, Float)]
+notaMaiorIgualSete xs = filter (\(_, _, nota) -> nota >= 7.0) xs
 
 -------
 -- F --
