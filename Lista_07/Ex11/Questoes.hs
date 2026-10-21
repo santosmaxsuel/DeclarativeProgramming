@@ -24,7 +24,9 @@ nomeAlunos xs = map (\(nome, _, _) -> nome) xs
 -------
 -- B --
 -------
-
+-- map (\(_, _, nota) -> nota) xs
+notasAlunos :: [(String, Int, Float)] -> [Float]
+notasAlunos xs = map (\(_, _, nota) -> nota) xs
 
 -------
 -- C --
