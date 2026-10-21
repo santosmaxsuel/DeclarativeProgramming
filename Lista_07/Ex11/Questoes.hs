@@ -109,4 +109,6 @@ somaDasIdades lista = foldr (\(_, idade, _) acumulador -> idade + acumulador) 0 
 -------
 -- N --
 -------
---
+-- foldr (\_ acc -> acc + 1) 0 lista
+quantidadeAlunos :: [(String, Int, Float)] -> Int
+quantidadeAlunos lista = foldr (\_ acc -> acc + 1) 0 lista
