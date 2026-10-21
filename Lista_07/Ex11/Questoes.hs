@@ -31,7 +31,9 @@ notasAlunos xs = map (\(_, _, nota) -> nota) xs
 -------
 -- C --
 -------
-
+-- map (\(_, idade, _) -> idade) xs
+idadesAluno :: [(String, Int, Float)] -> [Int]
+idadesAluno xs = map (\(_, idade, _) -> idade) xs
 
 -------
 -- D --
