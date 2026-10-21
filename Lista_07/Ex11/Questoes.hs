@@ -38,7 +38,7 @@ idadesAluno xs = map (\(_, idade, _) -> idade) xs
 -------
 -- D --
 -------
---
+-- map (\(_, _, nota) -> min 10.0 (nota + 0.5)) xs
 aumentarNotas :: [(String, Int, Float)] -> [Float]
 aumentarNotas xs = map (\(_, _, nota) -> min 10.0 (nota + 0.5)) xs
 
