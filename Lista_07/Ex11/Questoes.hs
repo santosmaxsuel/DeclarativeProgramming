@@ -17,7 +17,9 @@ alunos =
 -------
 -- A --
 -------
-
+-- map (\(nome, _, _) -> nome) alunos
+nomeAlunos :: [(String, Int, Float)] -> [String]
+nomeAlunos xs = map (\(nome, _, _) -> nome) xs
 
 -------
 -- B --
