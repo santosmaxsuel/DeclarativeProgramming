@@ -80,7 +80,7 @@ alunosAprovados lista = map (\(nome, _, _) -> nome) (filter (\(_, _, nota) -> no
 -------
 -- J --
 -------
--- filter (\(_, _, nota) -< nota >= 8) alunos
+-- filter (\(_, _, nota) -> nota >= 8) alunos
 notaMaiorIgualOito :: [(String, Int, Float)] -> [(String)]
 notaMaiorIgualOito lista = map (\(nome, _, _) -> nome) (filter (\(_, _, nota) -> nota >= 8) lista)
 
@@ -94,8 +94,9 @@ nomeNotaAprovados lista = map (\(nome, _, nota) -> (nome, nota)) (filter (\(_, _
 -------
 -- L --
 -------
-
--- 
+-- foldr (\(_, _, nota) acumulador -> nota + acumulador) 0 lista
+somaDasNota :: [(String, Int, Float)] -> Float
+somaDasNota lista = foldr (\(_, _, nota) acumulador -> nota + acumulador) 0 lista
 
 -------
 -- M --
