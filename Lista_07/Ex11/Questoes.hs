@@ -24,43 +24,44 @@ nomeAlunos xs = map (\(nome, _, _) -> nome) xs
 -------
 -- B --
 -------
--- map (\(_, _, nota) -> nota) xs
+-- map (\(_, _, nota) -> nota) alunos
 notasAlunos :: [(String, Int, Float)] -> [Float]
 notasAlunos xs = map (\(_, _, nota) -> nota) xs
 
 -------
 -- C --
 -------
--- map (\(_, idade, _) -> idade) xs
+-- map (\(_, idade, _) -> idade) alunos
 idadesAluno :: [(String, Int, Float)] -> [Int]
 idadesAluno xs = map (\(_, idade, _) -> idade) xs
 
 -------
 -- D --
 -------
--- map (\(_, _, nota) -> min 10.0 (nota + 0.5)) xs
+-- map (\(_, _, nota) -> min 10.0 (nota + 0.5)) alunos
 aumentarNotas :: [(String, Int, Float)] -> [Float]
 aumentarNotas xs = map (\(_, _, nota) -> min 10.0 (nota + 0.5)) xs
 
 -------
 -- E --
 -------
--- filter (\(_, _, nota) -> nota >= 7) xs
+-- filter (\(_, _, nota) -> nota >= 7) alunos
 notaMaiorIgualSete :: [(String, Int, Float)] -> [(String, Int, Float)]
 notaMaiorIgualSete xs = filter (\(_, _, nota) -> nota >= 7.0) xs
 
 -------
 -- F --
 -------
--- 
+-- filter (\(_, idade, _) -> idade > 20) alunos
 maiorDeVinte :: [(String, Int, Float)] -> [(String, Int)]
 maiorDeVinte xs = map (\(nome, idade, _) -> (nome, idade)) (filter (\(_, idade, _) -> idade > 20) xs) 
 
 -------
 -- G --
 -------
--- 
-
+-- filter (\(_, _, nota) -> nota >= 6.0 && nota <= 8.0)
+notaEntreSeisOito :: [(String, Int, Float)] -> [(String, Float)]
+notaEntreSeisOito xs = map (\(nome, _, nota) -> (nome, nota)) (filter (\(_, _, nota) -> nota >= 6.0 && nota <= 8.0) xs) 
 
 -------
 -- H --
