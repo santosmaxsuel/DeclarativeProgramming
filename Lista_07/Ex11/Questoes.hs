@@ -73,8 +73,9 @@ alunosReprovados lista = map (\(nome, _, _) -> nome) (filter (\(_, _, nota) -> n
 -------
 -- I --
 -------
--- 
-
+-- filter (\(_, _, nota) -> nota >= 7) alunos
+alunosAprovados :: [(String, Int, Float)] -> [(String)]
+alunosAprovados lista = map (\(nome, _, _) -> nome) (filter (\(_, _, nota) -> nota >= 7) lista)
 
 -------
 -- J --
