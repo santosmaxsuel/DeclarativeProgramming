@@ -101,7 +101,9 @@ somaDasNota lista = foldr (\(_, _, nota) acumulador -> nota + acumulador) 0 list
 -------
 -- M --
 -------
--- 
+-- foldr (\(_, idade, _) acumulador -> idade + acumulador) 0 lista
+somaDasIdades :: [(String, Int, Float)] -> Int
+somaDasIdades lista = foldr (\(_, idade, _) acumulador -> idade + acumulador) 0 lista
 
 
 -------
