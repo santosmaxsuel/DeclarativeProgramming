@@ -87,8 +87,9 @@ notaMaiorIgualOito lista = map (\(nome, _, _) -> nome) (filter (\(_, _, nota) ->
 -------
 -- K --
 -------
--- 
-
+-- filter (\(_, _, nota) -> nota >= 7) lista
+nomeNotaAprovados :: [(String, Int, Float)] -> [(String, Float)]
+nomeNotaAprovados lista = map (\(nome, _, nota) -> (nome, nota)) (filter (\(_, _, nota) -> nota >= 7) lista)
 
 -------
 -- L --
