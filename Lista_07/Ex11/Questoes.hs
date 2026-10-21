@@ -66,8 +66,9 @@ notaEntreSeisOito xs = map (\(nome, _, nota) -> (nome, nota)) (filter (\(_, _, n
 -------
 -- H --
 -------
--- 
-
+-- filter (\(_, _, nota) -> nota < 7) alunos
+alunosReprovados :: [(String, Int, Float)] -> [(String)]
+alunosReprovados lista = map (\(nome, _, _) -> nome) (filter (\(_, _, nota) -> nota < 7) lista)
 
 -------
 -- I --
