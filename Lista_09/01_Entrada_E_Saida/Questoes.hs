@@ -39,3 +39,26 @@ operacoes = do
     then putStrLn ("Divisao Inteira: " ++ show (divisaoInteira a b))
     else putStrLn ("Nao eh possivel dividir por zero.")
 
+-- 03
+
+numerosInteiros :: IO ()
+numerosInteiros = do
+  putStr "Digite um numero inteiro (0 para encerrar): "
+  primeiro <- readLn
+
+  lerNumeros primeiro 0 0
+
+lerNumeros :: Int -> Int -> Int -> IO ()
+lerNumeros numero quantidade soma
+  | numero == 0 = do
+      putStrLn ("Quantidade: " ++ show quantidade)
+      putStrLn ("Soma: " ++ show soma)
+
+      if quantidade > 0
+        then putStrLn ("Media: " ++ show (fromIntegral soma / fromIntegral quantidade))
+        else putStrLn "Nenhum numero foi informado."
+
+  | otherwise = do
+      putStr "Digite outro numero (0 para encerrar): "
+      proximo <- readLn
+      lerNumeros proximo (quantidade + 1) (soma + numero)
