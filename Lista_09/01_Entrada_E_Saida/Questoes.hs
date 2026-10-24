@@ -56,9 +56,10 @@ lerNumeros numero quantidade soma
 
       if quantidade > 0
         then putStrLn ("Media: " ++ show (fromIntegral soma / fromIntegral quantidade))
-        else putStrLn "Nenhum numero foi informado."
+        else putStrLn ("Nenhum numero foi informado.")
 
   | otherwise = do
       putStr "Digite outro numero (0 para encerrar): "
       proximo <- readLn
       lerNumeros proximo (quantidade + 1) (soma + numero)
+
