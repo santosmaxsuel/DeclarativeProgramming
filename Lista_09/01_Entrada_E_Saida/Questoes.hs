@@ -63,3 +63,4 @@ lerNumeros numero quantidade soma
       proximo <- readLn
       lerNumeros proximo (quantidade + 1) (soma + numero)
 
+-- 04
