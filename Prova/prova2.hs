@@ -19,3 +19,11 @@ converterArquivo entrada saida = do
   let resultado = map toUpper conteudo
   writeFile saida resultado
 
+class Descritivel a where
+  descricao :: a -> String
+
+data Produto = Produto String Double deriving (Show, Eq)
+
+instance Descritivel Produto where
+  descricao (Produto nome preco) =
+    nome ++ " - R$ " ++ show preco
