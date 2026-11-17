@@ -56,7 +56,7 @@ regiao(santa_catarina, sul).
 % EXERCICIO 2 - CAPITAIS DE TODAS AS UNIDADES FEDERATIVAS
 % ===============================================================
 
-% capital_estadual(UnidadeFederativa, Capital)
+% capital_estadual(UnidadeFederativa, Capital).
 
 % Norte
 capital_esadual(acre, rio_branco).
@@ -96,4 +96,67 @@ capital_estadual(rio_grande_do_sul, porto_alegre).
 capital_estadual(santa_catarina, florianopolis).
 
 capital_federal(brasilia).
+
+% ===============================================================
+% EXERCICIO 3 - MUNICIPIOS CADASTRADOS
+% ===============================================================
+
+% municipio(Municipio, UnidadeFederativa).
+
+% Bahia
+municipio(salvador, bahia).
+municipio(vitoria_da_conquista, bahia).
+municipio(jequie, bahia).
+municipio(ilheus, bahia).
+municipio(itabuna, bahia).
+municipio(barreiras, bahia).
+municipio(porto_seguro, bahia).
+
+% Sao Paulo
+municipio(sao_paulo, sao_paulo).
+municipio(campinas, sao_paulo).
+municipio(santos, sao_paulo).
+municipio(ribeirao_preto, sao_paulo).
+
+% Minas Gerais
+municipio(belo_horizonte, minas_gerais).
+municipio(uberlandia, minas_gerais).
+municipio(juiz_de_fora, minas_gerais).
+municipio(montes_claros, minas_gerais).
+
+% Pernambuco
+municipio(recife, pernambuco).
+municipio(caruaru, pernambuco).
+municipio(petrolina, pernambuco).
+
+% Ceara
+municipio(fortaleza, ceara).
+municipio(juazeiro_do_norte, ceara).
+municipio(sobral, ceara).
+
+% Goias
+municipio(goiania, goias).
+municipio(anapolis, goias).
+municipio(rio_verde, goias).
+
+% Parana
+municipio(curitiba, parana).
+municipio(londrina, parana).
+municipio(maringa, parana).
+
+% Rio Grande do Sul
+municipio(porto_alegre, rio_grande_do_sul).
+municipio(caxias_do_sul, rio_grande_do_sul).
+municipio(pelotas, rio_grande_do_sul).
+
+% Amazonas
+municipio(manaus, amazonas).
+municipio(parintins, amazonas).
+
+% Para
+municipio(belem, para).
+municipio(santarem, para).
+
+% Distrito Federal
+municipio(brasilia, distrito_federal).
 
