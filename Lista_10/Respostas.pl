@@ -1,0 +1,99 @@
+% ===============================================================
+% EXERCICIO 1 - REGIOES DAS 27 UNIDADES FEDERATIVAS
+% ===============================================================
+
+% regiao(UnidadeFederativa, Regiao).
+
+% ----------------
+% Regiao norte
+% ----------------
+regiao(acre, norte).
+regiao(amapa, norte).
+regiao(amazonas, norte).
+regiao(para, norte).
+regiao(rondonia, norte).
+regiao(roraima, norte).
+regiao(tocantins, norte).
+
+% ----------------
+% Regiao Nordeste
+% ----------------
+regiao(alagoas, nordeste).
+regiao(bahia, nordeste).
+regiao(ceara, nordeste).
+regiao(maranhao, nordeste).
+regiao(paraiba, nordeste).
+regiao(pernambuco, nordeste).
+regiao(piaui, nordeste).
+regiao(rio_grande_do_norte, nordeste).
+regiao(sergipe, nordeste).
+
+
+% ----------------
+% Regiao Centro-Oeste
+% ----------------
+regiao(distrito_federal, centro_oeste).
+regiao(goias, centro_oeste).
+regiao(mato_grosso, centro_oeste).
+regiao(mato_grosso_do_sul, centro_oeste).
+
+% ----------------
+% Regiao Sudeste
+% ----------------
+regiao(espirito_santo, sudeste).
+regiao(minas_gerais, sudeste).
+regiao(rio_de_janeiro, sudeste).
+regiao(sao_paulo, sudeste).
+
+% ----------------
+% Regiao Sul
+% ----------------
+regiao(parana, sul).
+regiao(rio_grande_do_sul, sul).
+regiao(santa_catarina, sul).
+
+% ===============================================================
+% EXERCICIO 2 - CAPITAIS DE TODAS AS UNIDADES FEDERATIVAS
+% ===============================================================
+
+% capital_estadual(UnidadeFederativa, Capital)
+
+% Norte
+capital_esadual(acre, rio_branco).
+capital_estadual(amapa, macapa).
+capital_estadual(amazonas, manaus).
+capital_estadual(para, belem).
+capital_estadual(rondonia, porto_velho).
+capital_estadual(roraima, boa_vista).
+capital_estadual(tocantins, palmas).
+
+% Nordeste
+capital_estadual(alagoas, maceio).
+capital_estadual(bahia, salvador).
+capital_estadual(ceara, fortaleza).
+capital_estadual(maranhao, sao_luis).
+capital_estadual(paraiba, joao_pessoa).
+capital_estadual(pernambuco, recife).
+capital_estadual(piaui, teresina).
+capital_estadual(rio_grande_do_norte, natal).
+capital_estadual(sergipe, aracaju).
+
+% Centro-Oeste
+capital_estadual(distrito_federal, brasilia).
+capital_estadual(goias, goiania).
+capital_estadual(mato_grosso, cuiaba).
+capital_estadual(mato_grosso_do_sul, campo_grande).
+
+% Sudeste
+capital_estadual(espirito_santo, vitoria).
+capital_estadual(minas_gerais, belo_horizonte).
+capital_estadual(rio_de_janeiro, rio_de_janeiro).
+capital_estadual(sao_paulo, sao_paulo).
+
+% Sul
+capital_estadual(parana, curitiba).
+capital_estadual(rio_grande_do_sul, porto_alegre).
+capital_estadual(santa_catarina, florianopolis).
+
+capital_federal(brasilia).
+
