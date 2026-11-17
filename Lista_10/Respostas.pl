@@ -160,3 +160,17 @@ municipio(santarem, para).
 % Distrito Federal
 municipio(brasilia, distrito_federal).
 
+% ===============================================================
+% EXERCICIO 4 - CONSULTAS SOBRE FATOS
+% ===============================================================
+
+% regiao(bahia, R).
+% regiao(minas_gerais, R)
+% regiao(parana, R).
+% capital_estadual(bahia, C).
+% capital_estadual(amazonas, C).
+% municipio(salvador, E).
+% municipio(ilheus, E).
+% municipio(campinas, E).
+
+
