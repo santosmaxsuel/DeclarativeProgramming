@@ -182,6 +182,6 @@ municipio(brasilia, distrito_federal).
 % capital_estadual(_, C).
 % municipio(C, bahia).
 % municipio(C, minas_gerais).
-% setof(E, M^municipio(M, E), Estados).
+% setof(E, M^municipio(M, E), Estados). ou distinct(E, municipio(_, E)).
 
 
