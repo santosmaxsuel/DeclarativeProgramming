@@ -212,3 +212,18 @@ regiao_da_capital(Capital, Regiao) :- capital_estadual(Estado, Capital), regiao(
 
 % municipio_e_capital(Cidade, Estado).
 municipio_e_capital(Cidade, Estado) :- municipio(Cidade, Estado), capital_estadual(Estado, Cidade).
+
+% ===============================================================
+% EXERCICIO 8 - FINDALL/3 - /3 SIGNIFICA 3 ARGUMENTOS
+% ===============================================================
+
+% findall(Template, Objetivo, Lista).
+% Template -> Define o que será coletado em cada solução;
+% Objetivo -> Condição que o Prolog deve executar para encontrar as soluções;
+% Lista    -> Variável que receberá todos os resultados encontrados.
+
+% findall(C, municipio(C, bahia), Cidades).
+% C                   -> O que coletar;
+% municipio(C, bahia) -> Onde procurar;
+% Cidades             -> Onde guardar.
+
