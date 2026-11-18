@@ -199,3 +199,10 @@ cidades_da_regiao(Regiao, Cidade) :- cidade_da_regiao(Cidade, Regiao).
 
 % capitais_da_regiao(Regiao, Capital).
 capitais_da_regiao(Regiao, Capital) :- regiao(Estado, Regiao) , capital_estadual(Estado, Capital).
+
+% ===============================================================
+% EXERCICIO 7 - REGRAS COMPOSTAS
+% ===============================================================
+
+% estado_da_cidade(Cidade, Estado).
+estado_da_cidade(Cidade, Estado) :- municipio(Cidade, Estado).
