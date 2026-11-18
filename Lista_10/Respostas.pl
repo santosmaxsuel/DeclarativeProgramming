@@ -189,6 +189,10 @@ municipio(brasilia, distrito_federal).
 % ===============================================================
 
 % cidade_da_regiao(Cidade, Regiao).
-
 cidade_da_regiao(Cidade, Regiao) :- municipio(Cidade, Estado), regiao(Estado, Regiao).
 
+% eh_capital_estadual(Cidade).
+eh_capital_estadual(Cidade) :- capital_estadual(_, Cidade).
+
+% cidades_da_regiao(Regiao, Cidade).
+cidades_da_regiao(Regiao, Cidade) :- cidade_da_regiao(Cidade, Regiao).
