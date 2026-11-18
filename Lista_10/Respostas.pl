@@ -206,3 +206,6 @@ capitais_da_regiao(Regiao, Capital) :- regiao(Estado, Regiao) , capital_estadual
 
 % estado_da_cidade(Cidade, Estado).
 estado_da_cidade(Cidade, Estado) :- municipio(Cidade, Estado).
+
+% regiao_da_capital(Capital, Regiao).
+regiao_da_capital(Capital, Regiao) :- capital_estadual(Estado, Capital), regiao(Estado, Regiao).
