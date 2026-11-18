@@ -184,4 +184,11 @@ municipio(brasilia, distrito_federal).
 % municipio(C, minas_gerais).
 % setof(E, M^municipio(M, E), Estados). ou distinct(E, municipio(_, E)).
 
+% ===============================================================
+% EXERCICIO 6 - MUNICIPIO PERTENCE A UMA REGIAO
+% ===============================================================
+
+% cidade_da_regiao(Cidade, Regiao).
+
+cidade_da_regiao(Cidade, Regiao) :- municipio(Cidade, Estado), regiao(Estado, Regiao).
 
