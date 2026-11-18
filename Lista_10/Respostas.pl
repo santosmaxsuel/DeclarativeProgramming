@@ -196,3 +196,6 @@ eh_capital_estadual(Cidade) :- capital_estadual(_, Cidade).
 
 % cidades_da_regiao(Regiao, Cidade).
 cidades_da_regiao(Regiao, Cidade) :- cidade_da_regiao(Cidade, Regiao).
+
+% capitais_da_regiao(Regiao, Capital).
+capitais_da_regiao(Regiao, Capital) :- regiao(Estado, Regiao) , capital_estadual(Estado, Capital).
