@@ -227,3 +227,4 @@ municipio_e_capital(Cidade, Estado) :- municipio(Cidade, Estado), capital_estadu
 % municipio(C, bahia) -> Onde procurar;
 % Cidades             -> Onde guardar.
 
+% findall(E, regiao(E, nordeste), Estados_Nordeste).
