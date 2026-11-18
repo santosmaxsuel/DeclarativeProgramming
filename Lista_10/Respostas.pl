@@ -173,4 +173,15 @@ municipio(brasilia, distrito_federal).
 % municipio(ilheus, E).
 % municipio(campinas, E).
 
+% ===============================================================
+% EXERCICIO 5 - CONSULTAS COM VARIAVEIS
+% ===============================================================
+
+% regiao(E, nordeste).
+% regiao(E, sudeste).
+% capital_estadual(_, C).
+% municipio(C, bahia).
+% municipio(C, minas_gerais).
+% setof(E, M^municipio(M, E), Estados).
+
 
