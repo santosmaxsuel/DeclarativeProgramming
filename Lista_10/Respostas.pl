@@ -237,3 +237,5 @@ informacoes_cidade(Cidade, Estado, Regiao) :- municipio(Cidade, Estado), regiao(
 % lista_capitais(nordeste, Capitais).
 lista_capitais(nordeste, Capitais) :- findall(C, regiao(C, nordeste), Capitais).
 
+% lista_cidades_regiao(Regiao, Cidades).
+lista_cidades_regiao(Regiao, Cidades) :- findall(C, cidade_da_regiao(C, Regiao), Cidades).
