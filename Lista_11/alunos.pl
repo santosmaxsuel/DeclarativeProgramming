@@ -1,0 +1,42 @@
+% ==========================================================
+% BASE DE DADOS: ALUNOS, DISCIPLINAS E NOTAS
+% ==========================================================
+
+% aluno(Nome, Idade, Curso).
+
+aluno(joao, 20, computacao).
+aluno(maria, 22, computacao).
+aluno(carlos, 19, sistemas).
+aluno(ana, 21, computacao).
+aluno(pedro, 24, sistemas).
+aluno(juliana, 23, engenharia).
+aluno(ricardo, 20, engenharia).
+aluno(fernanda, 25, computacao).
+
+% nota(Aluno, Disciplina, Nota1, Nota2).
+
+nota(joao, prolog, 8.0, 7.0).
+nota(joao, algoritmos, 6.0, 8.0).
+nota(joao, banco, 9.0, 7.0).
+nota(maria, prolog, 9.0, 8.0).
+nota(maria, algoritmos, 8.0, 9.0).
+nota(maria, banco, 7.0, 8.0).
+nota(carlos, prolog, 5.0, 6.0).
+nota(carlos, algoritmos, 7.0, 6.0).
+nota(carlos, banco, 6.0, 5.0).
+nota(ana, prolog, 10.0, 9.0).
+nota(ana, algoritmos, 9.0, 10.0).
+nota(ana, banco, 8.0, 9.0).
+nota(pedro, prolog, 4.0, 5.0).
+nota(pedro, algoritmos, 6.0, 5.0).
+nota(pedro, banco, 5.0, 6.0).
+nota(juliana, prolog, 7.0, 8.0).
+nota(juliana, algoritmos, 8.0, 7.0).
+nota(juliana, banco, 9.0, 8.0).
+nota(ricardo, prolog, 6.0, 7.0).
+nota(ricardo, algoritmos, 5.0, 7.0).
+nota(ricardo, banco, 8.0, 6.0).
+nota(fernanda, prolog, 9.0, 10.0).
+nota(fernanda, algoritmos, 10.0, 9.0).
+nota(fernanda, banco, 9.0, 9.0).
+
