@@ -40,3 +40,10 @@ nota(fernanda, prolog, 9.0, 10.0).
 nota(fernanda, algoritmos, 10.0, 9.0).
 nota(fernanda, banco, 9.0, 9.0).
 
+% ==========================================================
+% QUESTÕES
+% ==========================================================
+
+% Faça uma consulta que obtenha as duas notas de João em Prolog e calcule sua média.
+% nota(joao, prolog, N1, N2), Media is (N1 + N2) / 2, !.
+
