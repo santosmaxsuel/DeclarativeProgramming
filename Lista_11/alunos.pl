@@ -58,3 +58,18 @@ media(Aluno, Disciplina, Media) :- nota(Aluno, Disciplina, N1, N2), Media is (N1
 
 % Calcule a média de Pedro em Prolog.
 % nota(pedro, prolog, N1, N2), Media is (N1 + N2) / 2.
+
+% Descubra quais alunos possuem a primeira nota de Prolog maior que 8.
+% nota(Aluno, prolog, N1, _), N1 > 8.
+
+% Descubra quais alunos possuem a primeira nota de Prolog menor que 6.
+% nota(Aluno, prolog, N1, _), N1 < 6.
+
+% Descubra quais alunos obtiveram primeira nota de Prolog maior ou igual a 8.
+% nota(Aluno, prolog, N1, _), N1 >= 8.
+
+% Descubra quais alunos obtiveram segunda nota de Prolog menor ou igual a 6.
+% nota(Aluno, prolog, _, N2), N2 =< 6.
+
+% Considere que um aluno é aprovado quando: média >= 7. Encontre os alunos que ficaram abaixo da média.
+% nota(Aluno, prolog, N1, N2), Media is (N1 + N2) / 2, Media < 7.
