@@ -230,3 +230,6 @@ municipio_e_capital(Cidade, Estado) :- municipio(Cidade, Estado), capital_estadu
 % findall(E, regiao(E, nordeste), Estados_Nordeste).
 
 % findall(C, capitais_da_regiao(nordeste, C), Capitais_Nordeste).
+
+% informacoes_cidade(Cidade, Estado, Regiao).
+informacoes_cidade(Cidade, Estado, Regiao) :- municipio(Cidade, Estado), regiao(Estado, Regiao).
