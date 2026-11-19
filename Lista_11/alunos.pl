@@ -47,3 +47,14 @@ nota(fernanda, banco, 9.0, 9.0).
 % Faça uma consulta que obtenha as duas notas de João em Prolog e calcule sua média.
 % nota(joao, prolog, N1, N2), Media is (N1 + N2) / 2, !.
 
+% media(Aluno, Disciplina, Media).
+media(Aluno, Disciplina, Media) :- nota(Aluno, Disciplina, N1, N2), Media is (N1 + N2) / 2, !.
+
+% Calcule a média de Carlos em Prolog.
+% nota(carlos, prolog, N1, N2), Media is (N1 + N2) / 2.
+
+% Calcule a média de Ana em Prolog.
+% nota(ana, prolog, N1, N2), Media is (N1 + N2) / 2.
+
+% Calcule a média de Pedro em Prolog.
+% nota(pedro, prolog, N1, N2), Media is (N1 + N2) / 2.
