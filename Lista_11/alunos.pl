@@ -87,10 +87,22 @@ media(Aluno, Disciplina, Media) :- nota(Aluno, Disciplina, N1, N2), Media is (N1
 % aluno(Nome, Idade, _), Idade < 21.
 
 % Para cada aluno, calcule qual será sua idade daqui a 5 anos.
-% aluno(Nome, Nota, _), IdadeFutura is Idade + 5.
+% aluno(Nome, Idade, _), IdadeFutura is Idade + 5.
 
 % Calcule qual era a idade de cada aluno há 3 anos.
-% aluno(Nome, Nota, _), IdadePassada is Idade - 3.
+% aluno(Nome, Idade, _), IdadePassada is Idade - 3.
 
 % Calcule a idade de cada aluno daqui a 10 anos e mostre somente aqueles que terão pelo menos 30 anos.
-% aluno(Nome, Nota, _), IdadeFutura is Idade + 10, IdadeFutura >= 30.
+% aluno(Nome, Idade, _), IdadeFutura is Idade + 10, IdadeFutura >= 30.
+
+% Quais alunos de Computação possuem idade maior que 21?
+% aluno(Nome, Idade, computacao), Idade > 21.
+
+% Quais alunos de Sistemas possuem média de Prolog maior que 5?
+% aluno(Nome, Idade, sistemas), nota(Nome, prolog, N1, N2), Media is (N1 + N2) / 2, Media > 5.
+
+% Quais alunos de Engenharia possuem primeira nota maior ou igual a 7?
+% aluno(Nome, _, engenharia), nota(Nome, _, N1, _), N1 >= 7.
+
+% Crie um predicado: aprovado(Aluno, Disciplina) que seja verdadeiro quando a média das duas notas do aluno for maior ou igual a 7.
+aprovado(Aluno, Disciplina) :- nota(Aluno, Disciplina, N1, N2), Media is (N1 + N2) / 2, Media >= 7.
