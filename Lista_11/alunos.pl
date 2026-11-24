@@ -93,4 +93,4 @@ media(Aluno, Disciplina, Media) :- nota(Aluno, Disciplina, N1, N2), Media is (N1
 % aluno(Nome, Nota, _), IdadePassada is Idade - 3.
 
 % Calcule a idade de cada aluno daqui a 10 anos e mostre somente aqueles que terão pelo menos 30 anos.
-% 
+% aluno(Nome, Nota, _), IdadeFutura is Idade + 10, IdadeFutura >= 30.
