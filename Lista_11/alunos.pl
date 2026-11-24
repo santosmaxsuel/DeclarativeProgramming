@@ -73,3 +73,18 @@ media(Aluno, Disciplina, Media) :- nota(Aluno, Disciplina, N1, N2), Media is (N1
 
 % Considere que um aluno é aprovado quando: média >= 7. Encontre os alunos que ficaram abaixo da média.
 % nota(Aluno, prolog, N1, N2), Media is (N1 + N2) / 2, Media < 7.
+
+% Encontre alunos com idade maior que 21.
+% aluno(Nome, Idade, _), Idade > 21.
+
+% Encontre alunos com idade menor que 21.
+% aluno(Nome, Idade, _), Idade < 21.
+
+% Encontre alunos com idade maior ou igual a 23.
+% aluno(Nome, Idade, _), Idade >= 23.
+
+% Encontre alunos com idade entre 20 e 23, inclusive.
+% aluno(Nome, Idade, _), Idade < 21.
+
+% 
+% 
