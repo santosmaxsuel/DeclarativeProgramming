@@ -86,5 +86,11 @@ media(Aluno, Disciplina, Media) :- nota(Aluno, Disciplina, N1, N2), Media is (N1
 % Encontre alunos com idade entre 20 e 23, inclusive.
 % aluno(Nome, Idade, _), Idade < 21.
 
-% 
+% Para cada aluno, calcule qual será sua idade daqui a 5 anos.
+% aluno(Nome, Nota, _), IdadeFutura is Idade + 5.
+
+% Calcule qual era a idade de cada aluno há 3 anos.
+% aluno(Nome, Nota, _), IdadePassada is Idade - 3.
+
+% Calcule a idade de cada aluno daqui a 10 anos e mostre somente aqueles que terão pelo menos 30 anos.
 % 
