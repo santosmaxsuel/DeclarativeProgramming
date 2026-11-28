@@ -16,3 +16,5 @@ irmao(X, Y) :- mae(M, X), mae(M, Y), !.
 % Progenitores de Pedro: Joao e Ana
 % Irmaos de Pedro: Maria
 
+avo_homem(X, Y)  :- pai(X, Z), progenitor(Z, Y), !.
+avo_mulher(X, Y) :- mae(X, Z), progenitor(Z, Y), !.
