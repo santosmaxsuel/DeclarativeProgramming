@@ -7,3 +7,12 @@ classifica_nota(N) :- between(0, 10, N), N =< 4, !, writeln(insuficiente).
 classifica_nota(N) :- between(0, 10, N), N =< 6, !, writeln(regular).
 classifica_nota(N) :- between(0, 10, N), N =< 8, !, writeln(bom).
 classifica_nota(N) :- between(0, 10, N), !, writeln(excelente).
+
+cor(1, azul).
+cor(2, verde).
+cor(3, vermelho).
+
+escolhe_cor(X) :- cor(_, X).
+escolhe_cor_primeira(X) :- cor(_, X), !.
+
+% O Cut (!) interrompe o backtracking naquele ponto, impedindo que outras cores sejam retornadas
