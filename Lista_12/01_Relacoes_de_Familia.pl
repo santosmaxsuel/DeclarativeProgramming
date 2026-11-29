@@ -31,3 +31,18 @@ tia(X, Y) :- irmao(X, Z), progenitor(Z, Y).
 
 descendente(X, Y) :- progenitor(Y, X).
 descendente(X, Y) :- progenitor(Z, X), descendente(Z, Y).
+
+primo(X, Y) :- progenitor(PX, X), progenitor(PY, Y), irmao(PX, PY), dif(X, Y).
+
+parente(X, Y) :-
+  dif(X, Y),
+  (
+    descendente(X, Y);
+    descendente(Y, X);
+    irmao(X, Y);
+    primo(X, Y);
+    tio(X, Y);
+    tio(Y, X);
+    tia(X, Y);
+    tia(Y, X)
+  ).
