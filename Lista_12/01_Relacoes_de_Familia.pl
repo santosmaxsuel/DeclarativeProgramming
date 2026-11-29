@@ -1,16 +1,23 @@
-pai(joao, pedro).
-pai(joao, maria).
-pai(carlos, joao).
+% Exercicios 1 a 5
 
-mae(ana, pedro).
-mae(ana, maria).
-mae(lucia, joao).
+pai(carlos, joao). pai(carlos, paula).
+mae(lucia, joao). mae(lucia, paula).
+
+pai(joao, pedro). pai(joao, maria).
+mae(ana, pedro). mae(ana, maria).
+
+pai(roberto, bruno). pai(roberto, bia).
+mae(paula, bruno). mae(paula, bia).
+
+pai(pedro, daniel). pai(pedro, clara).
+mae(sofia, daniel). mae(sofia, clara).
+
+pai(tiago, luiza). mae(maria, luiza).
 
 progenitor(X, Y) :- pai(X, Y).
 progenitor(X, Y) :- mae(X, Y).
 
-irmao(X, Y) :- pai(P, X), pai(P, Y), !.
-irmao(X, Y) :- mae(M, X), mae(M, Y), !.
+irmao(X, Y) :- pai(P, X), pai(P, Y), mae(M, X), mae(M, Y), dif(X, Y).
 
 % Filhos de Joao: Pedro e Maria
 % Progenitores de Pedro: Joao e Ana
@@ -18,3 +25,6 @@ irmao(X, Y) :- mae(M, X), mae(M, Y), !.
 
 avo_homem(X, Y)  :- pai(X, Z), progenitor(Z, Y), !.
 avo_mulher(X, Y) :- mae(X, Z), progenitor(Z, Y), !.
+
+tio(X, Y) :- irmao(X, Z), progenitor(Z, Y).
+tia(X, Y) :- irmao(X, Z), progenitor(Z, Y).
