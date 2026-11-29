@@ -1,0 +1,5 @@
+soma(X, Y, R) :- R is X+Y.
+subtracao(X, Y, R) :- R is X-Y.
+multiplicacao(X, Y, R) :- R is X*Y.
+divisao(X, Y, R) :- Y =\= 0, R is X/Y.
+
