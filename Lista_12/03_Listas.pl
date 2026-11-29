@@ -1,0 +1,1 @@
+primeiro([X|_], X).
