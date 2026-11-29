@@ -16,3 +16,10 @@ escolhe_cor(X) :- cor(_, X).
 escolhe_cor_primeira(X) :- cor(_, X), !.
 
 % O Cut (!) interrompe o backtracking naquele ponto, impedindo que outras cores sejam retornadas
+
+f(X) :- X < 3, !.
+f(X) :- X < 6, !.
+f(4).
+
+% Em f(4), o Cut da segunda cláusula impede que o Prolog alcance o fato f(4) durante o Backtracking.
+
