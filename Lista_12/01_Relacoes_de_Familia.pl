@@ -28,3 +28,6 @@ avo_mulher(X, Y) :- mae(X, Z), progenitor(Z, Y), !.
 
 tio(X, Y) :- irmao(X, Z), progenitor(Z, Y).
 tia(X, Y) :- irmao(X, Z), progenitor(Z, Y).
+
+descendente(X, Y) :- progenitor(Y, X).
+descendente(X, Y) :- progenitor(Z, X), descendente(Z, Y).
