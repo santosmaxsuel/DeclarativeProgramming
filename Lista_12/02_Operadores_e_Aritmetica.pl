@@ -23,3 +23,16 @@ raizes(D, A, B, X1, X2) :-
   R is sqrt(D),
   X1 is (-B+R)/(2*A),
   X2 is (-B+R)/(2*A).
+
+classifica(N) :-
+  (
+    N > 0 -> write(positivo);
+    N < 0 -> write(negativo);
+    write(zero)
+  ), nl,
+
+  (integer(N) ->
+    (0 is N mod 2 -> write(par);
+    write(impar)), nl;
+    true
+  ).
