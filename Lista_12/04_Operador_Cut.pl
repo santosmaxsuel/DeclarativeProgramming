@@ -23,3 +23,7 @@ f(4).
 
 % Em f(4), o Cut da segunda cláusula impede que o Prolog alcance o fato f(4) durante o Backtracking.
 
+classifica_idade(I, crianca) :- integer(I), I >= 0, I =< 12, !.
+classifica_idade(I, adolescente) :- integer(I), I >= 13, I =< 17, !.
+classifica_idade(I, adulto) :- integer(I), I >= 18, I =< 59, !.
+classifica_idade(I, idoso) :- integer(I), I > 60, !.
