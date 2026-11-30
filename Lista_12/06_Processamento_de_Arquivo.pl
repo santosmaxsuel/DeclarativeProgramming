@@ -23,3 +23,10 @@ mostrar_linhas(S) :-
           writeln(Linha),
           mostrar_linhas(S)
     ).
+
+copiar_arquivo(Origem, Destino) :-
+    open(Origem, read, S1),
+    open(Destino, write, S2),
+    copy_stream_data(S1, S2),
+    close(S1),
+    close(S2).
