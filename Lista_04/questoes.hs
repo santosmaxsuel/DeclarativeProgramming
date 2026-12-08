@@ -111,3 +111,12 @@ quantosImpares (x : xs)
 quantosImparesAltaOrdem :: [Int] -> Int
 quantosImparesAltaOrdem xs = length(filter odd xs) -- Filtra os impares e retorna o tamanho da lista com os impares
 
+-- ------------------------------------------------
+-- Questao 12
+-- ------------------------------------------------
+pares :: [Int] -> [Int]
+pares [] = []
+pares (x : xs)
+  | even x = x : pares xs
+  | otherwise = pares xs
+
