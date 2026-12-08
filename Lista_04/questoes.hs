@@ -139,3 +139,15 @@ maior3 (x : xs)
   | x > m = x
   | otherwise = m
   where m = maior3 xs
+
+-- ------------------------------------------------
+-- Questao 14
+-- ------------------------------------------------
+menor3 :: [Int] -> Int
+menor3 [] = error "Lista Vazia"
+menor3 [x] = x
+menor3 (x : xs)
+  | x < m = x
+  | otherwise = m
+  where m = menor3 xs
+
