@@ -151,3 +151,13 @@ menor3 (x : xs)
   | otherwise = m
   where m = menor3 xs
 
+-- ------------------------------------------------
+-- Questao 15
+-- ------------------------------------------------
+maiorMenor :: [Int] -> (Int, Int)
+maiorMenor xs = (maior3 xs, menor3 xs)
+
+maiorMenor2 :: [Int] -> (Int, Int)
+maiorMenor2 [] = error "Lista Vazia"
+maiorMenor2 [x] = (x, x)
+maiorMenor2 (x : xs) = (max x a, min x b) where (a , b) = maiorMenor2 xs
