@@ -169,3 +169,12 @@ produtoLista :: [Int] -> Int
 produtoLista [] = 1
 produtoLista (head : tail) = head * produtoLista tail
 
+-- ------------------------------------------------
+-- Questao 18
+-- ------------------------------------------------
+maioresQue :: Int -> [Int] -> Int
+maioresQue n [] = 0
+maioresQue n (head : tail)
+  | n > head = 1 + maioresQue n tail
+  | otherwise = maioresQue n tail
+
