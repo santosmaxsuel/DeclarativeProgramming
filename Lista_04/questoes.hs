@@ -120,3 +120,12 @@ pares (x : xs)
   | even x = x : pares xs
   | otherwise = pares xs
 
+-- ------------------------------------------------
+-- Questao 13
+-- ------------------------------------------------
+impares :: [Int] -> [Int]
+impares [] = []
+impares (x : xs)
+  | odd x = x : impares xs
+  | otherwise = impares xs
+
