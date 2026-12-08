@@ -161,3 +161,11 @@ maiorMenor2 :: [Int] -> (Int, Int)
 maiorMenor2 [] = error "Lista Vazia"
 maiorMenor2 [x] = (x, x)
 maiorMenor2 (x : xs) = (max x a, min x b) where (a , b) = maiorMenor2 xs
+
+-- ------------------------------------------------
+-- Questao 17
+-- ------------------------------------------------
+produtoLista :: [Int] -> Int
+produtoLista [] = 1
+produtoLista (head : tail) = head * produtoLista tail
+
