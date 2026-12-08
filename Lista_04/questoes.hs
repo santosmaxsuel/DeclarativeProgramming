@@ -98,3 +98,16 @@ cidadesNoEstado _ [] = []
 cidadesNoEstado estado ((e, cidade, qtd) : resto)
   | estado == e = cidade : cidadesNoEstado estado resto
   | otherwise   = cidadesNoEstado estado resto
+
+-- ------------------------------------------------
+-- Questao 11
+-- ------------------------------------------------
+quantosImpares :: [Int] -> Int
+quantosImpares [] = 0
+quantosImpares (x : xs)
+  | odd x = 1 + quantosImpares xs
+  | otherwise = quantosImpares xs
+
+quantosImparesAltaOrdem :: [Int] -> Int
+quantosImparesAltaOrdem xs = length(filter odd xs) -- Filtra os impares e retorna o tamanho da lista com os impares
+
