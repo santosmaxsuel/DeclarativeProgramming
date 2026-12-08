@@ -129,3 +129,13 @@ impares (x : xs)
   | odd x = x : impares xs
   | otherwise = impares xs
 
+-- ------------------------------------------------
+-- Questao 14
+-- ------------------------------------------------
+maior3 :: [Int] -> Int
+maior3 [] = error "Lista Vazia"
+maior3 [x] = x
+maior3 (x : xs)
+  | x > m = x
+  | otherwise = m
+  where m = maior3 xs
