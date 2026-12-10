@@ -103,3 +103,9 @@ saldoBahiaRecursivo :: Campeonato -> Int
 saldoBahiaRecursivo [] = 0
 saldoBahiaRecursivo (x : xs) = saldoDoJogo x + saldoBahiaRecursivo xs
 
+-- e
+triunfoEmCasa :: Jogo -> Int
+triunfoEmCasa (tm, gm, tv, gv)
+  | tm == "Bahia" && gm > gv = 1
+  | otherwise = 0
+
