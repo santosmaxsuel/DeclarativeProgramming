@@ -90,3 +90,11 @@ pontosDoJogo (tm, gm, tv, gv)
 pontosBahiaRecursivo :: Campeonato -> Int
 pontosBahiaRecursivo [] = 0
 pontosBahiaRecursivo (x : xs) = pontosDoJogo x + pontosBahiaRecursivo xs
+
+-- c
+saldoDoJogo :: Jogo -> Int
+saldoDoJogo (tm, gm, tv, gv)
+  | tm == "Bahia" = gm - gv
+  | tv == "Bahia" = gv - gm
+  | otherwise = 0
+
