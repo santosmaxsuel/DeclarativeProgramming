@@ -98,3 +98,8 @@ saldoDoJogo (tm, gm, tv, gv)
   | tv == "Bahia" = gv - gm
   | otherwise = 0
 
+-- d
+saldoBahiaRecursivo :: Campeonato -> Int
+saldoBahiaRecursivo [] = 0
+saldoBahiaRecursivo (x : xs) = saldoDoJogo x + saldoBahiaRecursivo xs
+
