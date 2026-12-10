@@ -52,3 +52,12 @@ valores = [10, 20, 30]
 
 resultado = [n + v | n <- numeros, v <- valores, n + v > 25]
 
+-- QUESTÃO 3
+type Polinomio = [Double]
+
+somarPolinomios :: Polinomio -> Polinomio -> Polinomio
+somarPolinomios [] ys = ys
+somarPolinomios xs [] = xs
+somarPolinomios (x : xs) (y : ys) = (x + y) : somarPolinomios xs ys
+
+
