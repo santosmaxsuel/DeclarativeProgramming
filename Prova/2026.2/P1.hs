@@ -46,3 +46,9 @@ h 2 = hAux 2 0
 
 -}
 
+-- QUESTÃO 2
+numeros = [1, 2, 3, 4, 5]
+valores = [10, 20, 30]
+
+resultado = [n + v | n <- numeros, v <- valores, n + v > 25]
+
