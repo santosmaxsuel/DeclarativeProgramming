@@ -114,3 +114,12 @@ triunfoEmCasaRecursivo :: Campeonato -> Int
 triunfoEmCasaRecursivo [] = 0
 triunfoEmCasaRecursivo (x : xs) = triunfoEmCasa x + triunfoEmCasaRecursivo xs
 
+-- QUESTÃO 5
+f' :: Int -> Int -> Int
+f' x y = x
+
+main :: IO ()
+main = print (f' 10 (1 `div` 0))
+
+-- O programa imprime 10
+
