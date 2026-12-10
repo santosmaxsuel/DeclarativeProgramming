@@ -60,4 +60,28 @@ somarPolinomios [] ys = ys
 somarPolinomios xs [] = xs
 somarPolinomios (x : xs) (y : ys) = (x + y) : somarPolinomios xs ys
 
+-- QUESTÃO 4
+type Jogo = (String, Int, String, Int)
+type Campeonato = [Jogo]
+
+jogosBrasileirao :: Campeonato
+jogosBrasileirao =
+  [ ("Bahia", 2, "Flamengo", 1)
+  , ("Palmeiras", 1, "Bahia", 1)
+  , ("Gremio", 3, "Bahia", 0)
+  , ("Bahia", 1, "Vitoria", 0)
+  , ("Corinthians", 0, "São Paulo", 2)
+  , ("Vasco", 1, "Bahia", 2)
+  , ("Bahia", 0, "Cruzeiro", 0)
+  , ("Fluminense", 2, "Botafogo", 1)
+  , ("Bahia", 1, "Internacional", 2)
+  , ("Atletico-MG", 2, "Bahia", 2)
+  ]
+
+pontosDoJogo :: Jogo -> Int
+pontosDoJogo (tm, gm, tv, gv)
+  | tm == "Bahia" && gm > gv = 3
+  | tv == "Bahia" && gv > gm = 3
+  | (tm == "Bahia" || tv == "Bahia") && gm == gv = 1
+  | otherwise = 0
 
