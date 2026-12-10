@@ -78,6 +78,7 @@ jogosBrasileirao =
   , ("Atletico-MG", 2, "Bahia", 2)
   ]
 
+-- a
 pontosDoJogo :: Jogo -> Int
 pontosDoJogo (tm, gm, tv, gv)
   | tm == "Bahia" && gm > gv = 3
@@ -85,3 +86,7 @@ pontosDoJogo (tm, gm, tv, gv)
   | (tm == "Bahia" || tv == "Bahia") && gm == gv = 1
   | otherwise = 0
 
+-- b
+pontosBahiaRecursivo :: Campeonato -> Int
+pontosBahiaRecursivo [] = 0
+pontosBahiaRecursivo (x : xs) = pontosDoJogo x + pontosBahiaRecursivo xs
