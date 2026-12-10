@@ -109,3 +109,8 @@ triunfoEmCasa (tm, gm, tv, gv)
   | tm == "Bahia" && gm > gv = 1
   | otherwise = 0
 
+-- f
+triunfoEmCasaRecursivo :: Campeonato -> Int
+triunfoEmCasaRecursivo [] = 0
+triunfoEmCasaRecursivo (x : xs) = triunfoEmCasa x + triunfoEmCasaRecursivo xs
+
