@@ -6,3 +6,7 @@ dobrar xs = map (*2) xs
 -- (b) Escreva uma função para obter apenas os números pares de uma lista de inteiros
 pares :: [Int] -> [Int]
 pares xs = filter even xs
+
+-- (c) Somar todos os elementos de uma lista de inteiros
+somar :: [Int] -> Int
+somar xs = foldl (+) 0 xs 
