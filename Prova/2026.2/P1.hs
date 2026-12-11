@@ -135,3 +135,24 @@ contador x = x + 1
 
 -- As três funções são puras, pois não possuem efeitos colaterais.
 
+-- QUESTÃO 7
+
+{-
+
+a :: Float
+a = 10.0 / 0.0                     -----------------> INFINITY
+
+b :: Float
+b = 0.0 / 0.0                      -----------------> NaN (Not a Number)
+
+c :: Float
+c = a + 5.0                        -----------------> INFINITY
+
+d :: Float
+d = b == b                         -----------------> FALSE
+
+e :: Float
+e = a > 1000.0                     -----------------> TRUE
+
+-}
+
