@@ -152,3 +152,14 @@ foldr ((++)) [] [[2,4,6],[8,10,12],[14,16,18]]
 [2,4,6,8,10,12,14,16,18]
 
 -}
+
+-- k) foldr ((++) . reverse) [] ["haskell", "java", "python"]
+
+{-
+
+foldr ((++) . reverse) [] ["haskell", "java", "python"]
+foldr ((++)) [] ["lleksah", "avaj", "nohtyp"]
+["lleksahavajnohtyp"]
+
+-}
+
