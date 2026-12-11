@@ -43,3 +43,13 @@ obterSegundo :: [a] -> a
 obterSegundo (_:x:_) = x
 obterSegundo _ = error "Lista com menos de 2 elementos."
 
+-- 4. Avalie cada uma das expressões:
+-- (a) map odd [1,2,3,4,5]
+{-
+
+map odd [1,2,3,4,5]
+[True, False, True, False, True]
+
+-}
+
+-- 
