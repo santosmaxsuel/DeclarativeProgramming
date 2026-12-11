@@ -32,3 +32,14 @@ inverter (x : xs) = inverter xs ++ [x]
 inverter2 :: [Int] -> [Int]
 inverter2 xs = foldl (flip (:)) [] xs
 
+-- (b) Remover o último elemento da lista.
+removerUltimo :: [a] -> [a]
+removerUltimo [] = []
+removerUltimo [x] = []
+removerUltimo (x : xs) = x : removerUltimo xs
+
+-- (c) Obter o segundo elemento da lista.
+obterSegundo :: [a] -> a
+obterSegundo (_:x:_) = x
+obterSegundo _ = error "Lista com menos de 2 elementos."
+
