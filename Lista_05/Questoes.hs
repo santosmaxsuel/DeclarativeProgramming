@@ -168,6 +168,7 @@ foldr ((++)) [] ["lleksah", "avaj", "nohtyp"]
 {-
 
 map (map (+2)) [[1,2],[3,4,5,6],[7,8]]
+
 [
   map (+2) [1,2],
   map (+2) [3,4,5,6],
@@ -178,3 +179,7 @@ map (map (+2)) [[1,2],[3,4,5,6],[7,8]]
 
 
 -} 
+
+-- 5. A função mapish recebe uma lista de funções e um único elemento x. Em seguida, ela retorna uma lista dos resultados da aplicação de cada função sobre x. Implemente a função mapish.
+mapish :: [(a -> b)] -> a -> [b]
+mapish fs x = map (\f -> f x) fs
