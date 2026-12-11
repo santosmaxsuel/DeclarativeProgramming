@@ -123,3 +123,15 @@ main = print (f' 10 (1 `div` 0))
 
 -- O programa imprime 10
 
+-- QUESTÃO 6
+quadrado :: Int -> Int
+quadrado x = x * x
+
+soma :: Int -> Int -> Int
+soma x y = x + y
+
+contador :: Int -> Int
+contador x = x + 1
+
+-- As três funções são puras, pois não possuem efeitos colaterais.
+
