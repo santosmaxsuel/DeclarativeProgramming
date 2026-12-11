@@ -10,3 +10,7 @@ pares xs = filter even xs
 -- (c) Somar todos os elementos de uma lista de inteiros
 somar :: [Int] -> Int
 somar xs = foldl (+) 0 xs 
+
+-- (d) Calcular o produto de todos os elementos de uma lista.
+produto :: [Int] -> Int
+produto xs = foldr(*) 1 xs
