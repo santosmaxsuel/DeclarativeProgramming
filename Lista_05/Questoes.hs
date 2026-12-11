@@ -14,3 +14,12 @@ somar xs = foldl (+) 0 xs
 -- (d) Calcular o produto de todos os elementos de uma lista.
 produto :: [Int] -> Int
 produto xs = foldr(*) 1 xs
+
+-- 2. Implemente uma função de alta ordem polimórca myAll que verica se todos os elementos de uma lista satisfazem um predicado.
+myAll :: (a -> Bool) -> [a] -> Bool
+myAll p [] = True
+myAll p (x : xs) = p x && myAll p xs
+
+myAll2 :: (a -> Bool) -> [a] -> Bool
+myAll2 p xs = foldr (\x acc -> p x && acc) True xs
+
