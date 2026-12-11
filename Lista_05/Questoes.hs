@@ -23,3 +23,12 @@ myAll p (x : xs) = p x && myAll p xs
 myAll2 :: (a -> Bool) -> [a] -> Bool
 myAll2 p xs = foldr (\x acc -> p x && acc) True xs
 
+-- 3. Crie as seguintes funções polimórcas:
+-- (a) Inverter uma lista.
+inverter :: [Int] -> [Int]
+inverter [] = []
+inverter (x : xs) = inverter xs ++ [x]
+
+inverter2 :: [Int] -> [Int]
+inverter2 xs = foldl (flip (:)) [] xs
+
