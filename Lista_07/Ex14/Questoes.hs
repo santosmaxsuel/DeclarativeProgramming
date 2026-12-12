@@ -17,3 +17,6 @@ maioresQueTrezentos :: [(String, Float, Int)] -> [(String, Float)]
 maioresQueTrezentos lista = map (\(produto, preco, _) -> (produto, preco))
                             (filter (\(_, preco, _) -> preco > 300.0) lista)
 
+valorTotalEstoque :: [(String, Float, Int)] -> Float
+valorTotalEstoque lista = foldr (\(_, preco, estoque) acumulador -> acumulador + (preco * fromIntegral estoque)) 0 lista
+
